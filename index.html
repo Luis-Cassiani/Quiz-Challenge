@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz Challenge</h1>
+            <p>Select boxes to earn points!</p>
+        </header>
+        
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <div class="team-selection">
+                <h2>Select Teams</h2>
+                <div class="teams">
+                    <div class="team-input">
+                        <label for="team-a">Team A Name:</label>
+                        <input type="text" id="team-a" placeholder="Enter Team A name" value="Team A">
+                    </div>
+                    <div class="team-input">
+                        <label for="team-b">Team B Name:</label>
+                        <input type="text" id="team-b" placeholder="Enter Team B name" value="Team B">
+                    </div>
+                </div>
+            </div>
+            
+            <button id="start-btn" class="start-btn">Start Game</button>
+        </div>
+        
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <h2>Select a Box</h2>
+            <div class="score-board">
+                <div class="team-score" id="team-a-score">
+                    <span class="team-name" id="team-a-name">Team A</span>: 
+                    <span class="score" id="team-a-points">0</span> points
+                </div>
+                <div class="team-score" id="team-b-score">
+                    <span class="team-name" id="team-b-name">Team B</span>: 
+                    <span class="score" id="team-b-points">0</span> points
+                </div>
+            </div>
+            <div class="current-turn">
+                Current Turn: <span id="current-team">Team A</span>
+            </div>
+            <div class="game-board" id="questions-board">
+                <!-- Boxes will be generated here -->
+            </div>
+        </div>
+        
+        <!-- Question Screen -->
+        <div id="question-screen" class="screen question-screen">
+            <div class="question-text" id="question-text">The Earth is the third planet from the Sun.</div>
+            
+            <!-- True/False Questions -->
+            <div class="true-false-buttons" id="true-false-buttons">
+                <button id="true-btn" class="tf-btn">True</button>
+                <button id="false-btn" class="tf-btn">False</button>
+            </div>
+            
+            <!-- Multiple Choice Questions -->
+            <div class="multiple-choice" id="multiple-choice">
+                <button class="choice-btn" data-index="0"></button>
+                <button class="choice-btn" data-index="1"></button>
+                <button class="choice-btn" data-index="2"></button>
+                <button class="choice-btn" data-index="3"></button>
+            </div>
+            
+            <div class="answer-result" id="answer-result"></div>
+            <button id="continue-btn" class="continue-btn">Continue</button>
+        </div>
+        
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen result-screen">
+            <h2>Game Over</h2>
+            <div class="result-text" id="winner-text">Team A wins!</div>
+            <div class="final-scores">
+                <div class="final-score" id="final-team-a">
+                    <span class="team-name" id="final-team-a-name">Team A</span>: 
+                    <span class="score" id="final-team-a-points">0</span> points
+                </div>
+                <div class="final-score" id="final-team-b">
+                    <span class="team-name" id="final-team-b-name">Team B</span>: 
+                    <span class="score" id="final-team-b-points">0</span> points
+                </div>
+            </div>
+            <button id="play-again" class="play-again">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
